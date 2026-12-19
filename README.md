@@ -9,11 +9,17 @@
 
 ## 安装
 
+先将仓库克隆到本地：
+
+```sh
+git clone https://github.com/Yumerain/edge-tts-presets.git
+```
+
 1. 在 DSH 左侧进入 **插件** 页面，点击 **添加插件**。
-2. 填入仓库地址 `https://github.com/Yumerain/edge-tts-presets`，按提示安装并启用。
+2. 填入刚克隆目录的**绝对路径**（例如 `/home/you/edge-tts-presets`，Windows 如 `C:\Users\you\edge-tts-presets`），按提示安装并启用。
 3. 刷新页面后，左侧菜单会出现 **Edge TTS**。
 
-仓库已包含构建产物 `dist/`，从仓库安装无需额外构建。修改源码后，安装开发依赖（仅 TypeScript 编译器与 Node 类型）并重新构建：
+仓库已包含构建产物 `dist/`，克隆后直接安装无需额外构建。修改源码后，安装开发依赖（仅 TypeScript 编译器与 Node 类型）并重新构建：
 
 ```sh
 npm install
