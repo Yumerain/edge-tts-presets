@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Edge TTS voice presets",
+    "description": "Manage voice presets on the Edge TTS page in the left sidebar: pick a voice, adjust rate, volume, and pitch, preview and download mp3 audio, and create, edit, duplicate, delete, import, or export presets. Voices can be filtered by language and country/region; by default only zh-CN voices or voices matching the interface language are loaded. Speech is synthesized by the Microsoft Edge online Read Aloud service, so your text is sent to Microsoft; it is free and needs no registration, but has no official quota or SLA and is for personal use. In chat, the model can call edge_tts_synthesize to synthesize text to an mp3 with a saved preset."
+  }
+}

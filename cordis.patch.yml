@@ -1,0 +1,3 @@
+- insert:
+    - id: edge-tts
+      name: '@local/dsh-edge-tts'
